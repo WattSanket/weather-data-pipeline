@@ -1,0 +1,7 @@
+apache-airflow==2.8.1
+apache-airflow-providers-amazon
+apache-airflow-providers-snowflake
+boto3
+requests
+snowflake-connector-python
+pandas
